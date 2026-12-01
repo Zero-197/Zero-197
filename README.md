@@ -17,7 +17,6 @@ Backend developer from the Canary Islands, studying the double degree in **Physi
 
 ## Contact
 
-- LinkedIn: [addae-arguello-perez](https://es.linkedin.com/in/addae-arguello-perez-b81647329)
 - Email: addae.arguelloperez@gmail.com
 - Website: [zero137.es](https://zero137.es)
 
