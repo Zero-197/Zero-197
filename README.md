@@ -1,22 +1,9 @@
-# Hi, I'm Addae 👋
+Backend developer from the Canary Islands. I write TypeScript (NestJS) and C#, and study Physics & Mathematics at the Universidad de Alicante.
 
-Backend developer from the Canary Islands, studying the double degree in **Physics and Mathematics** at the Universidad de Alicante. I mostly write **TypeScript (NestJS)** and **C#**, and I like building things that real people use every day.
+I like building things people use every day:
 
-## What I'm working on
+- **[Colostrum Meeting](https://github.com/Zero-197/Colostrummeetingweb)** — the website of an international science conference in Canada. Next.js and TypeScript.
+- **Noether** — my personal assistant on WhatsApp. It reads my email and tells me what matters. NestJS and an AI agent.
+- **InfernalBreach** — an SCP: Secret Laboratory server with 2,600+ people on Discord. I write its plugins in C#.
 
-- **[Colostrum Meeting website](https://github.com/Zero-197/Colostrummeetingweb):** the official site of the II International Scientific Meeting on Colostrum (Guelph, Canada, 2026). Next.js 16, React 19, TypeScript and Tailwind CSS.
-- **Noether:** my personal assistant on WhatsApp. A NestJS service that answers through an AI agent, reads my Gmail, sorts emails by importance and manages reminders and Google Calendar.
-- **InfernalBreach:** an SCP: Secret Laboratory server with a Discord community of more than 2,600 members. I run its infrastructure and write its plugins in C#, including PvPManager, a modular PvP minigame system built on LabApi.
-
-## Tech I use
-
-- **Languages:** TypeScript · JavaScript · C# · Python
-- **Backend:** NestJS · REST APIs · WebSockets · OAuth 2.0 (Google APIs)
-- **Frontend:** Next.js · React · Vite · Tailwind CSS
-- **Ops:** Docker · Dokploy · pm2 · Uptime Kuma
-
-## Contact
-
-- Email: addae.arguelloperez@gmail.com
-- Website: [zero137.es](https://zero137.es)
-
+[zero137.es](https://zero137.es) · addae.arguelloperez@gmail.com
