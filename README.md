@@ -11,10 +11,10 @@ Backend developer from the Canary Islands, studying the double degree in **Physi
 
 ## Tech I use
 
-**Languages:** TypeScript · JavaScript · C# · Python
-**Backend:** NestJS · REST APIs · WebSockets · OAuth 2.0 (Google APIs)
-**Frontend:** Next.js · React · Vite · Tailwind CSS
-**Ops:** Docker · Dokploy · pm2 · Uptime Kuma
+- **Languages:** TypeScript · JavaScript · C# · Python
+- **Backend:** NestJS · REST APIs · WebSockets · OAuth 2.0 (Google APIs)
+- **Frontend:** Next.js · React · Vite · Tailwind CSS
+- **Ops:** Docker · Dokploy · pm2 · Uptime Kuma
 
 ## Contact
 
