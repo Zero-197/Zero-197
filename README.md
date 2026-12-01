@@ -21,4 +21,3 @@ Backend developer from the Canary Islands, studying the double degree in **Physi
 - Email: addae.arguelloperez@gmail.com
 - Website: [zero137.es](https://zero137.es)
 
-Most of my work lives in private repositories that belong to the communities I build for. Happy to walk through any of it.
