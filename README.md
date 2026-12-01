@@ -7,7 +7,6 @@ Backend developer from the Canary Islands, studying the double degree in **Physi
 - **[Colostrum Meeting website](https://github.com/Zero-197/Colostrummeetingweb):** the official site of the II International Scientific Meeting on Colostrum (Guelph, Canada, 2026). Next.js 16, React 19, TypeScript and Tailwind CSS.
 - **Noether:** my personal assistant on WhatsApp. A NestJS service that answers through an AI agent, reads my Gmail, sorts emails by importance and manages reminders and Google Calendar.
 - **InfernalBreach:** an SCP: Secret Laboratory server with a Discord community of more than 2,600 members. I run its infrastructure and write its plugins in C#, including PvPManager, a modular PvP minigame system built on LabApi.
-- **Self-hosted infrastructure:** my website, APIs and Discord bot run on my own servers with Docker (Dokploy), connected over WebSockets and monitored with Uptime Kuma.
 
 ## Tech I use
 
